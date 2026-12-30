@@ -1,0 +1,22 @@
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color .1s linear;
+    background-color: rgb(255, 255, 255)
+}
+
+#btn{
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(92, 92, 245);
+    padding: 10px;
+    font-weight: bolder;
+    transition: .2s linear;
+    cursor: pointer;
+}
+
+#btn:hover{
+    transform: translateY(-2px);
+}
